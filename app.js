@@ -1,5 +1,5 @@
 const apresentar = (nome) => {
-    console.log(`Bem-vindo ao BackEnd ${nome}`);
+    console.log(`Olá, ${nome}! Estamos a aprender Git.`);
 }
 
 apresentar("David");
